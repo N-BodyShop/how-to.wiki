@@ -60,4 +60,4 @@ Various tools such as [[printtipsy]], [[pynbody]] and [[pytipsy]] are able to au
 
 # Conversion utilities
 
-The [[Tipsy tools]] (see: https://github.com/N-BodyShop/tipsy_tools) utility programs can convert between tipsy formats and other popular formats like the [[Gadget]] snap format (and the [[Nchilada]] format)
+The [[Tipsy tools]] (see: https://github.com/N-BodyShop/tipsy_tools) utility programs can convert between tipsy formats and other popular formats like the [[Gadget]] snap format.   There are other utilities for [[Nchilada]] format but not in tipsy tools.
