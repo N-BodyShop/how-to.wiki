@@ -1,13 +1,13 @@
 **printtipsy** is a stand alone quick reader program for tipsy format files (binary & standard) for the unix/linux command line.
 
-Usage: printtipsy [-af] [-av] [-a CSV] [-p nprint (def 10)] [-i istart] [-e iend] [-n nth] [-gds] [-sphere x y z r] [-nc] [-prop] filename
+_Usage: printtipsy [-af] [-av] [-a CSV] [-p nprint (def 10)] [-i istart] [-e iend] [-n nth] [-gds] [-sphere x y z r] [-nc] [-prop] filename_
 
-By default printtipsy prints the header and the properties of the first 10 particles of each type in plain text.  The only required argument is a _filename_.  You can use optional parameters to print every nth particle (with -n), where to start (-i) and end (-e) and how many to print (-p).  It can also print the properties with -prop (e.g. total mass, centre of mass position & motion).  You can modify which ones are included in the properties using the -sphere option.  You can limit is to only gas, dark or star with -dgs (or any subset, -g is gas only).
+By default printtipsy prints the header and the properties of the first 10 particles of each type in plain text.  The only required argument is a _filename_.  You can use optional parameters to print every nth particle (with -n), where to start (-i) and end (-e) and how many to print (-p).  It can also print the properties with -prop (e.g. total mass, centre of mass position & motion).  You can modify which ones are included in the properties using the -sphere option.  You can limit is to only gas, dark or star with -dgs (or any subset, -g is gas only). -nc Attempts to force printtipsy to read the file contents even if it cannot determine what the format is.
 
 # Getting and compiling
 The source is: [printtipsy.c](https://github.com/N-BodyShop/how-to/blob/main/printtipsy.c)  
 It can be compiled with:  
-gcc printtipsy.c -lm -o printtipsy
+_gcc printtipsy.c -lm -o printtipsy_
 
 The main dependency is the xdr library for std format files and associated headers xdr.h and rpc.h    
 printtipsy was written by James Wadsley
