@@ -16,4 +16,4 @@ The standard rockstar-galaxies documentation gives the basic requirements for ru
 AVG_PARTICLE_SPACING = 0.0147 # for a 25h Mpc box with ~1.5e9 particles
 ```
 
-- bwk 10/11/2021
+_bwk 10/11/2021_
