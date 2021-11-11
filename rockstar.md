@@ -16,4 +16,6 @@ The standard rockstar-galaxies documentation gives the basic requirements for ru
 AVG_PARTICLE_SPACING = 0.0147 # for a 25h Mpc box with ~1.5e9 particles
 ```
 
+In this repository, in `rocktar/tipsy_example`, you can find a working set of configuration files and a SLURM submission script for running rockstar-galaxies on Niagara with a snapshot from Amaroq.
+
 _bwk 10/11/2021_
